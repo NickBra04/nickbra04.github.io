@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Scopri i miei progetti Java nel mio portfolio personale, con dettagli e immagini.">
+    <meta name="keywords" content="Portfolio Java, Progetti Java, Programmazione Java, Sviluppo software">
+    <link rel="stylesheet" href="style2.css" id="theme-style">
+    <title>Portfolio Progetti Java</title>
+</head>
+<body>
+    <header>
+        <h1>Portfolio Progetti Java</h1>
+    </header>
+    <div class="card">
+        <img src="img/barrel.png" alt="Progetto 2">
+        <div class="card-content">
+            <h2 class="card-title">Progetto 2</h2>
+            <p class="card-description">Descrizione breve del Progetto 2. Un progetto innovativo che esplora le capacità di sviluppo Java per risolvere problemi complessi.</p>
+            <button onclick="showDetails()">Scopri di più</button>
+        </div>
+    </div>
+
+    <div id="detailSection" class="detail-section">
+        <button class="close-btn" onclick="hideDetails()">&times;</button>
+        <img src="img/barrel.png" alt="Progetto 2" style="width: 100%; height: auto; margin-bottom: 20px;">
+        <h2>Progetto 2</h2>
+        <p>Questa è una descrizione dettagliata del progetto 2. In questo progetto, ho sviluppato un'applicazione Java che gestisce l'interazione avanzata con strutture dati e utilizza algoritmi di ottimizzazione per migliorare l'efficienza. Sono state implementate diverse funzionalità come la gestione degli input e un'interfaccia utente user-friendly.</p>
+    </div>
+
+    <script>
+        function showDetails() {
+            document.getElementById('detailSection').classList.add('active');
+        }
+
+        function hideDetails() {
+            document.getElementById('detailSection').classList.remove('active');
+        }
+    </script>
+</body>
+</html>
